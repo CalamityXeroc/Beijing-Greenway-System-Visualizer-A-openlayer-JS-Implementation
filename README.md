@@ -9,9 +9,29 @@
 
 A modern WebGIS platform for exploring Beijing's greenway network, built with Vue 3 + OpenLayers + PostgreSQL/PostGIS.
 
+> [!IMPORTANT]
+> ## 🚀 Looking for the Full Edition?
+>
+> This repository is the **Lite edition** (OpenLayers implementation) — **no commercial GIS license required**, clone and run.
+>
+> The **Full edition** (GeoScene implementation) adds 13 more modules: deep-learning function profiles (29,993 nodes), smart recommendation, greenway health assessment, spatial analysis, route planning, isochrone reachability, 3D flyover, and more.
+>
+> 👉 **[Beijing-Greenway-GeoScene-Visualizer (Full Edition)](https://github.com/CalamityXeroc/Beijing-Greenway-GeoScene-Visualizer)**
+>
+> | Aspect | This repo (Lite) | Full Edition |
+> |---|---|---|
+> | Map engine | OpenLayers 8.2 | GeoScene JS SDK 4.33 |
+> | Commercial license | **None needed** | GeoScene Server optional |
+> | Backend routes | 4 | **17** |
+> | Deep-learning profiles / recommendation / assessment | ❌ | ✅ |
+> | Route planning / isochrones / spatial analysis | ❌ | ✅ |
+> | 3D flyover / panorama | ❌ | ✅ |
+> | AI assistant + conversation analytics | ✅ | ✅ |
+
+
 **[English](./README.md) | [中文](./README_zh-CN.md)**
 
-> ⚡ **Quick Start?** See the [**快速部署指南.md**](./快速部署指南.md) for complete setup instructions (PostgreSQL + Node.js configuration included)
+> ⚡ **Quick Start?** See the [**部署指南.md**](./部署指南.md) for complete setup instructions (PostgreSQL + Node.js configuration included)
 
 *Currently fully developing for the 2026 ESRI Cup China University Student GIS Software Development Competition, temporarily stopping updates❤
 

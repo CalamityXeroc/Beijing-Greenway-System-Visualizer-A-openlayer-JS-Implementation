@@ -1,4 +1,4 @@
-﻿# 北京绿道系统可视化平台
+# 北京绿道系统可视化平台
 
 ![Vue](https://img.shields.io/badge/Vue-3.4.0-brightgreen.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)
@@ -9,11 +9,31 @@
 
 基于 Vue 3 + OpenLayers + PostgreSQL/PostGIS 的现代 WebGIS 平台，交互式探索北京绿道网络。
 
+> [!IMPORTANT]
+> ## 想找完整版？
+>
+> 本仓库是**轻量版**（OpenLayers 实现）—— **无需商业 GIS 许可**，clone 即可运行。
+>
+> **完整版**（GeoScene 实现）额外包含 13 个模块：深度学习功能画像（29,993 节点）、智能推荐、绿道体检评估、空间分析、路径规划、可达圈分析、3D 飞行漫游等。
+>
+> **完整版地址：** https://github.com/CalamityXeroc/Beijing-Greenway-GeoScene-Visualizer
+>
+> | 维度 | 本仓库（轻量版） | 完整版 |
+> |---|---|---|
+> | 地图引擎 | OpenLayers 8.2 | GeoScene JS SDK 4.33 |
+> | 商业许可 | **无需** | GeoScene Server 可选 |
+> | 后端路由 | 4 个 | **17 个** |
+> | 深度学习画像 / 智能推荐 / 体检评估 | 无 | 有 |
+> | 路径规划 / 可达圈 / 空间分析 | 无 | 有 |
+> | 3D 漫游 / 全景 | 无 | 有 |
+> | AI 助手 + 对话分析 | 有 | 有 |
+
+
 目前正在全力投入于易智睿杯中国大学生GIS软件开发竞赛，更新暂时暂停~
 
 **[English](./README.md) | [中文](./README_zh-CN.md)**
 
-> ⚡ **快速开始？** 请查看 [**快速部署指南.md**](./快速部署指南.md) — 5 分钟内部署完整系统（包含 PostgreSQL、Node.js 配置步骤）
+> ⚡ **快速开始？** 请查看 [**部署指南.md**](./部署指南.md) — 5 分钟内部署完整系统（包含 PostgreSQL、Node.js 配置步骤）
 
 ---
 
