@@ -362,7 +362,7 @@ VITE_API_BASE=http://localhost:3001
 This project is an entry to the **2026 Esri Cup China University Student GIS Software Development Competition** and was awarded the **National First Prize in the Application Development Track** (Entry No. **C186**, College of Applied Arts and Science, Beijing Union University).
 
 -  🏆 **Award**: 2026 Esri Cup China University Student GIS Software Development Competition — Application Development Track — **First Prize**
--  📄 **Software Copyright**: Application filed
+-  📄 **Software Copyright**: Registered in the People's Republic of China
 -  📝 **Paper**: Under review for publication
 -  ⚠️ **Strictly No Commercial Use**: Provided for education, research, and competition demonstration only. Any commercial use is strictly prohibited without prior written authorization from the authors.
 -  Attribution is required for citations or derivative works.
